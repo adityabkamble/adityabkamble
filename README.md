@@ -38,3 +38,4 @@ Computer Organisation course project: an assembler that translates SimpleRISC as
 - LinkedIn: [aditya-kamble-2653223a8](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
 - Email: adibkamble1940@gmail.com
 - GitHub: [@adityabkamble](https://github.com/adityabkamble)
+**▶ Live chatbot demo:** https://adityabkamble-ai-chatbot.streamlit.app/
