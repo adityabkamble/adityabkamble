@@ -1,8 +1,12 @@
 # Hi, I'm Aditya Kamble 👋
 
-**Full-stack & AI-focused developer** · B.Tech Computer Science, IIIT Delhi (2024–2028)
+### Generative AI & Software Engineer | IIIT Delhi '26
 
-I build web applications and AI-powered tools, and I enjoy working close to the metal too — from React front ends and Express APIs to a SimpleRISC assembler and simulator written in Python.
+I build LLM-powered applications and full-stack products — from document-aware chatbots to web services — and I also enjoy working close to the metal, such as a SimpleRISC assembler and simulator written in Python.
+
+**Open to:** AI/GenAI Engineer · Software Engineer roles in Pune, Mumbai, Bengaluru, Hyderabad & Remote
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
 
 ## 🚀 Featured projects
 
@@ -31,8 +35,6 @@ Computer Organisation course project: an assembler that translates SimpleRISC as
 
 ## 📫 Connect with me
 
-- LinkedIn: [aditya-kamble-2653223a8](https://www.linkedin.com/in/aditya-kamble-2653223a8)
+- LinkedIn: [aditya-kamble-2653223a8](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
 - Email: adibkamble1940@gmail.com
 - GitHub: [@adityabkamble](https://github.com/adityabkamble)
-
-Open to internships, collaboration and interesting projects.
