@@ -12,7 +12,7 @@ I build LLM-powered applications and full-stack products — from document-aware
 
 ### [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot)
 
-Streamlit chat app powered by Groq (Llama 3.3 70B) via LangChain. Upload a PDF, TXT or DOCX document and ask questions about it — relevant passages are retrieved with semantic search using FastEmbed embeddings (BAAI/bge-small-en-v1.5) and in-memory cosine similarity, with a keyword-overlap fallback, and passed to the model as context. Download the whole conversation or a single answer as a PDF. Supports bring-your-own-key (BYOK), so you can paste your own Groq API key in the sidebar.
+Streamlit chat app powered by Groq (openai/gpt-oss-20b) via LangChain. Upload a PDF, TXT or DOCX document and ask questions about it — relevant passages are retrieved with semantic search using FastEmbed embeddings (BAAI/bge-small-en-v1.5) and in-memory cosine similarity, with a keyword-overlap fallback, and passed to the model as context. Download the whole conversation or a single answer as a PDF. Supports bring-your-own-key (BYOK), so you can paste your own Groq API key in the sidebar.
 
 **Live demo:** https://adityabkamble-ai-chatbot.streamlit.app/
 
