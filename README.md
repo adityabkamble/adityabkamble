@@ -8,34 +8,30 @@ I build LLM-powered applications and full-stack products — from document-aware
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
 
-## 🚀 Featured projects
+## 🚀 Featured Project
 
-### 💬 [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot)
-Streamlit chat app powered by a Groq-hosted LLM via LangChain. Upload a PDF, TXT or DOCX document and ask questions about it — relevant passages are selected with keyword-overlap retrieval and passed to the model as context. Supports bring-your-own-key for public demos.
+### [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot)
 
-`Python` · `Streamlit` · `LangChain` · `Groq`
+Streamlit chat app powered by Groq (Llama 3.3 70B) via LangChain. Upload a PDF, TXT or DOCX document and ask questions about it — relevant passages are retrieved with semantic search using FastEmbed embeddings (BAAI/bge-small-en-v1.5) and in-memory cosine similarity, with a keyword-overlap fallback, and passed to the model as context. Download the whole conversation or a single answer as a PDF. Supports bring-your-own-key (BYOK), so you can paste your own Groq API key in the sidebar.
 
-### 🔗 [QuickCut — URL Shortener](https://github.com/adityabkamble/quickcut-url-shortener)
-Full-stack URL shortener with custom aliases, click recording (timestamp, referrer, user agent), rate limiting and Helmet security headers.
+**Live demo:** https://adityabkamble-ai-chatbot.streamlit.app/
 
-`React` · `Vite` · `Node.js` · `Express` · `MongoDB`
+`Python` · `Streamlit` · `LangChain` · `Groq` · `FastEmbed`
 
-### 🖥️ [CO Project — SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/CO_PROJECT)
-Computer Organisation course project: an assembler that translates SimpleRISC assembly to 32-bit binary, plus a simulator that executes it and traces registers, flags and memory. Includes automated graders and test cases.
+## 🛠️ Tech Stack
 
-`Python` · `Computer Architecture` · `Assembler` · `Simulator`
+- **Languages:** Python, C++, Java, JavaScript, TypeScript, SQL
+- **AI / ML:** LangChain, Groq, OpenAI API, Hugging Face, scikit-learn, TensorFlow, PyTorch
+- **Web:** React, Next.js, Node.js, Express, Flask, Streamlit
+- **Databases & Tools:** MongoDB, MySQL, PostgreSQL, Redis, Git, Docker, Linux
 
-## 🛠️ Skills
+## 📚 More Projects
 
-**Languages:** Python · JavaScript · C · C++ · HTML · CSS
+- **[SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/SimpleRISC-Assembler-Simulator)** — Python assembler and simulator for the SimpleRISC ISA, with a full instruction set and memory model.
+- **[AI Chatbot (Groq + LangChain)](https://github.com/adityabkamble/AI-Conversational-Chatbot)** — the featured project above.
+- More in my [repositories](https://github.com/adityabkamble?tab=repositories).
 
-**Frameworks & tools:** React · Node.js · Express · Streamlit · LangChain · MongoDB · Git · GitHub
+## 📫 Connect
 
-**Interests:** AI/LLM applications · Full-stack development · System design · Computer architecture
-
-## 📫 Connect with me
-
-- LinkedIn: [aditya-kamble-2653223a8](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
-- Email: adibkamble1940@gmail.com
-- GitHub: [@adityabkamble](https://github.com/adityabkamble)
-**▶ Live chatbot demo:** https://adityabkamble-ai-chatbot.streamlit.app/
+- LinkedIn: https://www.linkedin.com/in/aditya-kamble-2653223a8/
+- GitHub: https://github.com/adityabkamble
