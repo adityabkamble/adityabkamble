@@ -13,19 +13,19 @@ I build live, tested AI and full-stack products: LangGraph agents, RAG with cita
 
 | Project | What it does | Stack | Live |
 |---|---|---|---|
-| [Agentic AI Research Assistant](https://github.com/adityabkamble/agentic-ai-research-assistant) | LangGraph Planner → Researcher → Writer agent; web search tools; cited report with download | Python, LangGraph, Groq, Streamlit, FastAPI | [▶ Demo](https://adityabkamble-agentic-research.streamlit.app/) |
-| [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot) | Multi-document Q&A (up to 5 files), source citations by file/page/chunk, persistent local FAISS store | Python, Streamlit, Groq, FastEmbed, FAISS | [▶ Demo](https://adityabkamble-ai-chatbot.streamlit.app/) |
-| [Plant Leaf Disease Detection](https://github.com/adityabkamble/plant-leaf-disease-detection) | Pre-trained MobileNetV2 CNN via ONNX (38 PlantVillage classes, top-3) + colour baseline; own training pipeline | Python, Streamlit, ONNX Runtime, MobileNetV2 | [▶ Demo](https://adityabkamble-plant-leaf.streamlit.app/) |
-| [QuickCut URL Shortener](https://github.com/adityabkamble/quickcut-url-shortener) | Custom aliases, click analytics, API-key auth, TTL cache, rate limiting | React, Express, MongoDB | [▶ Demo](https://quickcut-adityabkamble.onrender.com/) |
-| [Real-time Chat App](https://github.com/adityabkamble/real-time-chat-app) | Rooms, presence, typing indicators, message history | Node.js, Express, Socket.IO | [▶ Demo](https://real-time-chat-app-cl1i.onrender.com/) |
-| [SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/CO-Project) | Assembler + simulator: parsing, encoding, registers, memory, branching | Python | — |
+| [Agentic AI Research Assistant](https://github.com/adityabkamble/agentic-ai-research-assistant) | LangGraph Planner → Researcher → Writer agent; web search tools; cited report | Python, LangGraph, Groq, Streamlit, FastAPI | [▶ Demo](https://adityabkamble-agentic-research.streamlit.app/) |
+| [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot) | Multi-document Q&A, citations by file/page/chunk, persistent local FAISS store | Python, Streamlit, Groq, FastEmbed, FAISS | [▶ Demo](https://adityabkamble-ai-chatbot.streamlit.app/) |
+| [Plant Leaf Disease Detection](https://github.com/adityabkamble/plant-leaf-disease-detection) | MobileNetV2 CNN via ONNX (38 classes, top-3) + colour baseline | Python, Streamlit, ONNX Runtime | [▶ Demo](https://adityabkamble-plant-leaf.streamlit.app/) |
+| [QuickCut URL Shortener](https://github.com/adityabkamble/quickcut-url-shortener) | Custom aliases, analytics, API-key auth, TTL cache, rate limiting | React, Express, MongoDB | [▶ Demo](https://quickcut-adityabkamble.onrender.com/) |
+| [Real-time Chat App](https://github.com/adityabkamble/real-time-chat-app) | Rooms, presence, typing indicators, history | Node.js, Express, Socket.IO | [▶ Demo](https://real-time-chat-app-cl1i.onrender.com/) |
+| [SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/CO_PROJECT) | Parsing, encoding, registers, memory, branching | Python | — |
 
 ## 🛠 Tech stack
 
-**AI/ML:** LangGraph, LangChain, Groq, RAG, FAISS, FastEmbed, ONNX, MobileNetV2, TensorFlow
+**AI/ML:** LangGraph, LangChain, Groq, RAG, FAISS, FastEmbed, ONNX, MobileNetV2
 **Backend:** Python, FastAPI, Node.js, Express, Socket.IO, REST APIs
 **Frontend:** React, Streamlit, HTML/CSS/JavaScript
-**Data & tools:** MongoDB, SQL, Git, GitHub Actions, Render, Streamlit Cloud
+**Tools:** MongoDB, SQL, Git, GitHub Actions, Render, Streamlit Cloud
 
 ## 🎓 Education
 
