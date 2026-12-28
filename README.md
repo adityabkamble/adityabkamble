@@ -12,9 +12,9 @@ I build LLM-powered applications and full-stack products — from document-aware
 ## 🚀 Featured Projects
 
 ### 🤖 [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot)
-**[Live demo](https://ai-conversational-chatbot-v1.streamlit.app/)** · Streamlit · LangChain · Groq · FastEmbed
+**[Live demo](https://adityabkamble-ai-chatbot.streamlit.app/)** · Streamlit · LangChain · Groq · FastEmbed · FAISS
 
-Chat generally, or attach a PDF, TXT or DOCX document using the **+** button in the chat box only and ask questions about it. Answers are grounded in the document: the app extracts the text, splits it into chunks, embeds them locally with FastEmbed, and retrieves the most relevant chunks with in-memory cosine search (keyword-overlap fallback) — no hosted vector database. Persistent chat history (SQLite), streaming responses, adjustable temperature and Markdown export.
+Chat generally, or attach up to 5 PDF, TXT or DOCX documents using the **+** button in the chat box only and ask questions about them. Answers include source citations (file, PDF page, chunk). The app extracts text per page, splits it into chunks, embeds them with FastEmbed, ranks by cosine similarity (keyword-overlap fallback), and saves vectors in a persistent local FAISS store that restores documents in later sessions — best-effort on Streamlit Cloud, whose filesystem is ephemeral. Sample document, answer PDF download, tests and CI.
 
 ### 🏥 [MedBook — Doctor Appointment Booking](https://github.com/adityabkamble/MedBook)
 **[Live demo](https://medbook-phi.vercel.app/)** · Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS
