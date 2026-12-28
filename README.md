@@ -2,38 +2,40 @@
 
 ### Generative AI & Software Engineer · IIIT Delhi '26
 
-I build live, tested AI and full-stack products: LangGraph agents, RAG with citations, CNN inference, and real-time web apps.
+I build tested AI and full-stack products: LangGraph agents, RAG with citations, CNN inference, and real-time web apps. Five of the six featured projects below have live demos.
 
 **Open to:** AI/GenAI Engineer · Software Engineer roles — Pune, Mumbai, Bengaluru, Hyderabad & Remote
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
 [![Email](https://img.shields.io/badge/Email-aditya22599%40iiitd.ac.in-red?style=flat&logo=gmail)](mailto:aditya22599@iiitd.ac.in)
 
-## 🚀 Featured projects (all live, with tests & CI)
+## 🚀 Featured projects (five live demos; test counts verified from each repo)
 
-| Project | What it does | Stack | Live |
-|---|---|---|---|
-| [Agentic AI Research Assistant](https://github.com/adityabkamble/agentic-ai-research-assistant) | LangGraph Planner → Researcher → Writer agent; web search tools; cited report | Python, LangGraph, Groq, Streamlit, FastAPI | [▶ Demo](https://adityabkamble-agentic-research.streamlit.app/) |
-| [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot) | Multi-document Q&A, citations by file/page/chunk, persistent local FAISS store | Python, Streamlit, Groq, FastEmbed, FAISS | [▶ Demo](https://adityabkamble-ai-chatbot.streamlit.app/) |
-| [Plant Leaf Disease Detection](https://github.com/adityabkamble/plant-leaf-disease-detection) | MobileNetV2 CNN via ONNX (38 classes, top-3) + colour baseline | Python, Streamlit, ONNX Runtime | [▶ Demo](https://adityabkamble-plant-leaf.streamlit.app/) |
-| [QuickCut URL Shortener](https://github.com/adityabkamble/quickcut-url-shortener) | Custom aliases, analytics, API-key auth, TTL cache, rate limiting | React, Express, MongoDB | [▶ Demo](https://quickcut-adityabkamble.onrender.com/) |
-| [Real-time Chat App](https://github.com/adityabkamble/real-time-chat-app) | Rooms, presence, typing indicators, history | Node.js, Express, Socket.IO | [▶ Demo](https://real-time-chat-app-cl1i.onrender.com/) |
-| [SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/CO_PROJECT) | Parsing, encoding, registers, memory, branching | Python | — |
+| Project | Differentiator | What it does | Tests | Demo |
+|---|---|---|---|---|
+| [Agentic AI Research Assistant](https://github.com/adityabkamble/agentic-ai-research-assistant) | Agentic web research, not document chat | LangGraph planner → researcher → writer; web + arXiv search, cited reports, Streamlit + FastAPI, Groq | 7 pytest tests, CI | [Live](https://agentic-ai-research-assistant-aditya.streamlit.app) |
+| [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot) | Document RAG, not web research | Multi-document PDF/TXT/DOCX Q&A with source citations, FastEmbed embeddings, local FAISS vector store (best-effort persistence on Streamlit Cloud), Groq/LangChain | 26 pytest tests, CI | [Live](https://ai-conversational-chatbot-aditya.streamlit.app) |
+| [Plant Leaf Disease Detection](https://github.com/adityabkamble/plant-leaf-disease-detection) | Computer vision, not an LLM app | MobileNetV2 CNN via ONNX across 38 classes with top-3 predictions and a colour baseline, Streamlit | 5 pytest tests, CI | [Live](https://plant-leaf-disease-aditya.streamlit.app) |
+| [QuickCut URL Shortener](https://github.com/adityabkamble/quickcut-url-shortener) | Backend/API engineering | React + Express + MongoDB, custom aliases, click analytics, API-key auth, rate limiting | 5 Node tests*, CI | [Live](https://quickcut-url-shortener.onrender.com) |
+| [Real-time Chat App](https://github.com/adityabkamble/real-time-chat-app) | Real-time transport, not AI chat | Node + Express + Socket.IO rooms, presence and typing indicators | 1 Node test, CI | [Live](https://real-time-chat-app-yq9q.onrender.com) |
+| [SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/simplerisc-assembler-simulator) | CS fundamentals / systems | Python SimpleRISC assembler and simulator (Computer Organisation course project) with supplied grader test cases; no live demo and no CI | Grader cases | — |
+
+\* One QuickCut test is an integration test that is skipped unless `TEST_MONGO_URI` is set, so CI runs the remaining tests without a database.
 
 ## 🛠 Tech stack
 
-**AI/ML:** LangGraph, LangChain, Groq, RAG, FAISS, FastEmbed, ONNX, MobileNetV2
-**Backend:** Python, FastAPI, Node.js, Express, Socket.IO, REST APIs
-**Frontend:** React, Streamlit, HTML/CSS/JavaScript
-**Tools:** MongoDB, SQL, Git, GitHub Actions, Render, Streamlit Cloud
+- **AI / ML:** LangGraph, LangChain, RAG, FAISS, FastEmbed, Groq, TensorFlow/Keras, ONNX
+- **Backend:** Python, FastAPI, Node.js, Express, Socket.IO, REST APIs
+- **Frontend:** React, Streamlit, HTML/CSS/JavaScript
+- **Databases / storage:** MongoDB, FAISS
+- **Tools:** Git, GitHub Actions, Docker, Render, Streamlit Cloud
 
 ## 🎓 Education
 
-- **IIIT Delhi** — B.Tech (2022–2026)
-- Class XII, Namo RIMS Pune — 92.17% · Class X, JNV Satara — 89.6%
+**B.Tech, Computer Science & Engineering** — IIIT Delhi (2022–2026)
 
-## 🏆 Achievements
+## 🏆 Highlights
 
-- 250+ DSA problems solved
-- TCS NQT: Coding 73.89 · Advanced 70.37 · Total 69.22
-- CBSE Merit Certificate
+- 3rd rank — IIITD hackathon (AI track)
+- Smart India Hackathon participant
+- Open-source contributor (Hacktoberfest)
