@@ -2,25 +2,25 @@
 
 ### Generative AI & Software Engineer · IIIT Delhi '26
 
-I build tested AI and full-stack products: LangGraph agents, RAG with citations, CNN inference, and real-time web apps. Five of the six featured projects below have live demos.
+I build tested AI and full-stack products: LangGraph agents, RAG with citations, CNN inference, and real-time web apps.
 
 **Open to:** AI/GenAI Engineer · Software Engineer roles — Pune, Mumbai, Bengaluru, Hyderabad & Remote
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
 [![Email](https://img.shields.io/badge/Email-aditya22599%40iiitd.ac.in-red?style=flat&logo=gmail)](mailto:aditya22599@iiitd.ac.in)
 
-## 🚀 Featured projects (five live demos; test counts verified from each repo)
+## 🚀 Featured projects
+
+Live status verified 29 Dec 2026: three demos are live; the plant and chat demos are currently offline and need redeployment, so they are not claimed as live.
 
 | Project | Differentiator | What it does | Tests | Demo |
 |---|---|---|---|---|
-| [Agentic AI Research Assistant](https://github.com/adityabkamble/agentic-ai-research-assistant) | Agentic web research, not document chat | LangGraph planner → researcher → writer; web + arXiv search, cited reports, Streamlit + FastAPI, Groq | 7 pytest tests, CI | [Live](https://adityabkamble-agentic-research.streamlit.app/) |
-| [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot) | Document RAG, not web research | Multi-document PDF/TXT/DOCX Q&A with source citations, FastEmbed embeddings, local FAISS vector store (best-effort persistence on Streamlit Cloud), Groq/LangChain | 26 pytest tests, CI | [Live](https://adityabkamble-ai-chatbot.streamlit.app/) |
-| [Plant Leaf Disease Detection](https://github.com/adityabkamble/plant-leaf-disease-detection) | Computer vision, not an LLM app | Pre-trained MobileNetV2 CNN via ONNX across 38 classes with top-3 predictions and a colour-analysis fallback, Streamlit | 5 pytest tests, CI | [Live](https://adityabkamble-plant-disease.streamlit.app/) |
-| [QuickCut URL Shortener](https://github.com/adityabkamble/quickcut-url-shortener) | Backend/API engineering | React + Express + MongoDB, custom aliases, click analytics, API-key auth, rate limiting | 5 Node tests*, CI | [Live](https://quickcut-adityabkamble.onrender.com) |
-| [Real-time Chat App](https://github.com/adityabkamble/real-time-chat-app) | Real-time transport, not AI chat | Node + Express + Socket.IO rooms, presence and typing indicators | 1 Node test, CI | [Live](https://real-time-chat-aditya.onrender.com) |
-| [SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/simplerisc-assembler-simulator) | CS fundamentals / systems | Python SimpleRISC assembler and simulator (Computer Organisation course project) with supplied grader test cases; no live demo and no CI | Grader cases | — |
-
-\* One QuickCut test is an integration test that is skipped unless `TEST_MONGO_URI` is set, so CI runs the remaining tests without a database.
+| [Agentic AI Research Assistant](https://github.com/adityabkamble/agentic-ai-research-assistant) | Agentic web research | LangGraph planner → researcher → writer, retries, citation validation, PDF export, Streamlit + FastAPI, Groq | 9 pytest tests, CI | [Live](https://adityabkamble-agentic-research.streamlit.app/) |
+| [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot) | Document RAG | PDF/TXT/DOCX Q&A with citations, hybrid BM25+semantic retrieval, recall/MRR evaluation, FastEmbed + FAISS | 27 pytest tests, CI | [Live](https://adityabkamble-ai-chatbot.streamlit.app/) |
+| [Plant Leaf Disease Detection](https://github.com/adityabkamble/plant-leaf-disease-detection) | Computer vision | Pre-trained MobileNetV2 ONNX, 38 classes, top-3, colour fallback, metrics module, disclaimer | 5 pytest tests, CI | Offline — redeploy needed |
+| [QuickCut URL Shortener](https://github.com/adityabkamble/quickcut-url-shortener) | Backend/API engineering | React + Express + MongoDB, dashboard JWT auth, QR codes, link expiry, analytics | Node tests, CI | [Live](https://quickcut-adityabkamble.onrender.com) |
+| [Real-time Chat App](https://github.com/adityabkamble/real-time-chat-app) | Real-time transport | Socket.IO rooms, presence, typing, JWT login, optional MongoDB persistence | 1 Node test, CI | Offline — redeploy needed |
+| [SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/simplerisc-assembler-simulator) | CS fundamentals | Python assembler/simulator, visual trace viewer, grader cases | 3 pytest tests, CI | — |
 
 ## 🛠 Tech stack
 
@@ -28,7 +28,7 @@ I build tested AI and full-stack products: LangGraph agents, RAG with citations,
 - **Backend:** Python, FastAPI, Node.js, Express, Socket.IO, REST APIs
 - **Frontend:** React, Streamlit, HTML/CSS/JavaScript
 - **Databases / storage:** MongoDB, FAISS
-- **Tools:** Git, GitHub Actions, Render, Streamlit Cloud
+- **Tools:** Git, GitHub Actions, Docker, Render, Streamlit Cloud
 
 ## 🎓 Education
 
