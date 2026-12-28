@@ -44,3 +44,9 @@ Search any public repository to see open issues, contributor statistics and char
 - **Email:** kambleadityab@gmail.com
 - **LinkedIn:** [linkedin.com/in/aditya-kamble-2653223a8](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
 - **GitHub:** [github.com/adityabkamble](https://github.com/adityabkamble)
+
+## Latest projects
+- **Agentic AI Research Assistant** — LangGraph planner/researcher/writer, cited reports. Live: https://adityabkamble-agentic-research.streamlit.app/
+- **Plant Leaf Disease Detection** — leaf health baseline + MobileNetV2 pipeline. Live: https://adityabkamble-plant-leaf.streamlit.app/
+- **Real-time Chat** — Socket.IO rooms, presence, typing. Live: https://real-time-chat-app-cl1i.onrender.com/
+- **QuickCut** — URL shortener with API-key auth, TTL cache, analytics and rate limiting. Live: https://quickcut-adityabkamble.onrender.com/
