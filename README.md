@@ -19,7 +19,7 @@ Live status verified 29 Dec 2026: the Agentic, Chatbot, Plant, QuickCut and Real
 | [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot) | Document RAG | PDF/TXT/DOCX Q&A with citations, hybrid BM25+semantic retrieval, recall/MRR evaluation, FastEmbed + FAISS | 27 pytest tests, CI | [Live](https://adityabkamble-ai-chatbot.streamlit.app/) |
 | [Plant Leaf Disease Detection](https://github.com/adityabkamble/plant-leaf-disease-detection) | Computer vision | Pre-trained MobileNetV2 ONNX, 38 classes, top-3, colour fallback, metrics module, disclaimer | 5 pytest tests, CI | [Live](https://adityabkamble-plant-leaf.streamlit.app/) |
 | [QuickCut URL Shortener](https://github.com/adityabkamble/quickcut-url-shortener) | Backend/API engineering | React + Express + MongoDB, dashboard JWT auth, QR codes, link expiry, analytics | Node tests, CI | [Live](https://quickcut-adityabkamble.onrender.com) |
-| [Real-time Chat App](https://github.com/adityabkamble/real-time-chat-app) | Real-time transport | Socket.IO rooms, presence, typing, JWT login, optional MongoDB persistence (live demo uses in-memory storage) | 1 Node test, CI | [Live](https://real-time-chat-app-cl1i.onrender.com/) |
+| [Real-time Chat App](https://github.com/adityabkamble/real-time-chat-app) | Real-time transport | Socket.IO rooms, presence, typing, JWT login, MongoDB persistence (live demo MongoDB-backed) | 1 Node test, CI | [Live](https://real-time-chat-app-cl1i.onrender.com/) |
 | [SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/simplerisc-assembler-simulator) | CS fundamentals | Python assembler/simulator, visual trace viewer, grader cases | 3 pytest tests, CI | — |
 
 ## 🛠 Tech stack
