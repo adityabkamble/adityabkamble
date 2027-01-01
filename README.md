@@ -32,7 +32,7 @@ Live status verified 29 Dec 2026: the Agentic, Chatbot, Plant, QuickCut and Real
 
 ## 🎓 Education
 
-**B.Tech, Computer Science & Engineering** — IIIT Delhi (2022–2026)
+**B.Tech, EVE Electronics and VLSI Engineering** — IIIT Delhi (2022–2026)
 
 ## 🏆 Highlights
 
